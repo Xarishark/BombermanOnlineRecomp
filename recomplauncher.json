@@ -30,7 +30,8 @@
     ],
     "env": {
       "BMO_RECOMP_DISC": "{game}"
-    }
+    },
+    "opens": "game"
   },
   "settings": [
     {
